@@ -114,19 +114,19 @@ No requirements.
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_external"></a> [external](#provider\_external) | n/a |
 
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [external_external.this](https://registry.terraform.io/providers/hashicorp/external/latest/docs/data-sources/external) | data source |
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_cache_dir"></a> [cache\_dir](#input\_cache\_dir) | Path where files will be cached | `string` | `".filecache"` | no |
 | <a name="input_python_cmd"></a> [python\_cmd](#input\_python\_cmd) | Command to use when executing the python external resource | `list(string)` | <pre>[<br/>  "python"<br/>]</pre> | no |
 | <a name="input_refresh"></a> [refresh](#input\_refresh) | Retrieve file even if the URI is already cached on the system | `string` | `"false"` | no |
@@ -136,7 +136,7 @@ No requirements.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_filepaths"></a> [filepaths](#output\_filepaths) | Map of uri => cached filepaths |
 
 <!-- END TFDOCS -->
